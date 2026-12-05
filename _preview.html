@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preview</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #0e0d13; }
+  body { padding: 16px; }
+  #viewport { overflow: hidden; border: 1px solid #332947; }
+  iframe { display: block; width: 1000px; height: 900px; border: 0; background: #06060a; transform-origin: top left; }
+</style>
+</head>
+<body>
+<div id="viewport"><iframe id="frame" title="Vault Store preview" src="index.html"></iframe></div>
+<script>
+  const params = new URLSearchParams(location.search);
+  const width = Number(params.get("w") || 390);
+  const height = Number(params.get("h") || 760);
+  const scale = Number(params.get("s") || 1);
+  const frame = document.getElementById("frame");
+  const viewport = document.getElementById("viewport");
+  frame.style.width = width + "px";
+  frame.style.height = height + "px";
+  frame.style.transform = `scale(${scale})`;
+  viewport.style.width = Math.round(width * scale) + "px";
+  viewport.style.height = Math.round(height * scale) + "px";
+</script>
+</body>
+</html>

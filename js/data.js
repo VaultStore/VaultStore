@@ -9,7 +9,7 @@
    number. Use the country code and digits only — no +, spaces
    or dashes. Example: 201012345678
    ───────────────────────────────────────────────────────────── */
-const WHATSAPP_NUMBER = "201000000000";
+const WHATSAPP_NUMBER = "+20 10 11760186";
 
 /* ─────────────────────────────────────────────────────────────
    2) LISTINGS
